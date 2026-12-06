@@ -1,0 +1,3 @@
+# Runtime uses the Python 3.10+ standard library only.
+# Install the following to run the test suite:
+pytest>=8.0.0
